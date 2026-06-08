@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>im a baby kitten where is mama</title>
+    <meta
+      name="description"
+      content="don't worry, little one. mama is just out hunting."
+    />
+    <meta property="og:title" content="im a baby kitten where is mama" />
+    <meta
+      property="og:description"
+      content="don't worry, little one. mama is just out hunting."
+    />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%88%3C/text%3E%3C/svg%3E" />
+    <style>
+      :root {
+        --text: #1f1f1f;
+        --muted: #5f6368;
+        --border: #dadce0;
+        --link: #1a0dab;
+        --bg: #ffffff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 18px 28px 0;
+        flex-wrap: wrap;
+      }
+      .wordmark {
+        font-family: "Times New Roman", serif;
+        font-size: 28px;
+        font-weight: 400;
+        letter-spacing: -1px;
+        color: var(--muted);
+        user-select: none;
+      }
+      .wordmark .a { color: #ea4335; }
+      .wordmark .b { color: #fbbc04; }
+      .wordmark .c { color: #34a853; }
+      .wordmark .d { color: #4285f4; }
+      .searchbar {
+        flex: 1;
+        max-width: 690px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: 44px;
+        padding: 0 16px;
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        background: #fff;
+        box-shadow: 0 1px 6px rgba(32, 33, 36, 0.06);
+      }
+      .searchbar input {
+        flex: 1;
+        border: 0;
+        outline: 0;
+        font-size: 16px;
+        color: var(--text);
+        background: transparent;
+      }
+      .searchbar svg { flex-shrink: 0; }
+      nav {
+        display: flex;
+        gap: 28px;
+        padding: 18px 28px 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 14px;
+        color: var(--muted);
+        overflow-x: auto;
+        margin-top: 14px;
+      }
+      nav .tab {
+        padding-bottom: 12px;
+        white-space: nowrap;
+      }
+      nav .tab.active {
+        color: var(--link);
+        border-bottom: 3px solid var(--link);
+        font-weight: 500;
+      }
+      main {
+        max-width: 720px;
+        padding: 22px 28px 80px;
+      }
+      .stats {
+        font-size: 13px;
+        color: var(--muted);
+        margin-bottom: 18px;
+      }
+
+      .ai-card {
+        position: relative;
+        border-radius: 28px;
+        padding: 22px 24px 20px;
+        background:
+          radial-gradient(120% 80% at 0% 0%, #e7f0ff 0%, transparent 55%),
+          radial-gradient(120% 80% at 100% 0%, #ffe7f3 0%, transparent 55%),
+          radial-gradient(120% 80% at 50% 100%, #efe7ff 0%, transparent 60%),
+          #fafbff;
+        border: 1px solid #ecebf3;
+      }
+      .ai-card__header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .ai-card__label {
+        font-size: 16px;
+        font-weight: 500;
+        color: #1f1f1f;
+      }
+      .ai-card__body p {
+        margin: 0 0 14px;
+        line-height: 1.55;
+        font-size: 15.5px;
+        color: #1f1f1f;
+      }
+      .ai-card__body h3 {
+        margin: 18px 0 8px;
+        font-size: 16px;
+        font-weight: 600;
+        color: #1f1f1f;
+      }
+      .ai-card__body a {
+        color: var(--link);
+        text-decoration: none;
+      }
+      .ai-card__body a:hover { text-decoration: underline; }
+      .ai-card__footer {
+        margin-top: 16px;
+        display: flex;
+        gap: 8px;
+        font-size: 13px;
+        color: var(--muted);
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        background: #fff;
+        cursor: pointer;
+        color: #1f1f1f;
+      }
+      .disclaimer {
+        margin-top: 18px;
+        font-size: 12px;
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .sparkle {
+        animation: spin 6s linear infinite;
+      }
+      @keyframes spin {
+        from { transform: rotate(0); }
+        to { transform: rotate(360deg); }
+      }
+
+      .kitten {
+        font-size: 22px;
+        line-height: 1;
+        margin-left: 6px;
+      }
+
+      footer {
+        max-width: 720px;
+        padding: 0 28px 60px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      footer a { color: var(--muted); }
+
+      @media (max-width: 640px) {
+        header { padding: 14px 16px 0; gap: 12px; }
+        nav { padding: 14px 16px 0; gap: 20px; }
+        main { padding: 18px 16px 60px; }
+        footer { padding: 0 16px 40px; }
+        .wordmark { font-size: 24px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wordmark" aria-label="search">
+        <span class="a">g</span><span class="b">o</span><span class="c">o</span><span class="b">g</span><span class="c">l</span><span class="a">e</span>
+      </div>
+      <div class="searchbar" role="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <circle cx="11" cy="11" r="7" stroke="#9aa0a6" stroke-width="2" />
+          <path d="m20 20-3.5-3.5" stroke="#9aa0a6" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <input
+          type="text"
+          value="im a baby kitten where is mama"
+          aria-label="Search"
+          readonly
+        />
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3Z" fill="#4285f4"/>
+          <path d="M5 11a7 7 0 0 0 14 0" stroke="#4285f4" stroke-width="2" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </header>
+
+    <nav aria-label="result categories">
+      <div class="tab active">All</div>
+      <div class="tab">Images</div>
+      <div class="tab">Videos</div>
+      <div class="tab">Shopping</div>
+      <div class="tab">News</div>
+      <div class="tab">Forums</div>
+      <div class="tab">Web</div>
+    </nav>
+
+    <main>
+      <div class="stats">About 1 result (∞ seconds)</div>
+
+      <section class="ai-card" aria-label="AI Overview">
+        <div class="ai-card__header">
+          <svg class="sparkle" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#4285f4"/>
+                <stop offset="50%" stop-color="#9b72f2"/>
+                <stop offset="100%" stop-color="#f86ab0"/>
+              </linearGradient>
+            </defs>
+            <path
+              d="M12 2 13.8 8.2 20 10 13.8 11.8 12 18 10.2 11.8 4 10 10.2 8.2 Z"
+              fill="url(#g)"
+            />
+            <circle cx="19" cy="5" r="1.4" fill="url(#g)" />
+            <circle cx="5" cy="19" r="1.1" fill="url(#g)" />
+          </svg>
+          <div class="ai-card__label">AI Overview</div>
+          <span class="kitten" aria-hidden="true">🐈</span>
+        </div>
+
+        <div class="ai-card__body">
+          <p>
+            Don't worry, little one! Your mama is likely just taking a short
+            break from the nest to hunt, use the litter box, or find a safe
+            spot for you. Mother cats are highly protective and rarely stray
+            far from their babies. Stay exactly where you are, stay warm, and
+            she will be back soon to look after you!
+          </p>
+
+          <h3>If You Are a Human Who Found a Kitten</h3>
+          <p>
+            If you are asking on behalf of a tiny kitten you just found
+            outside, the best thing you can do is leave them alone in a warm,
+            dry spot and watch from a safe distance. Mother cats typically
+            only leave their litters to search for food and will return.
+          </p>
+          <p>
+            However, if the kitten is in immediate danger, appears sick, or if
+            the mother does not return for many hours, they may need
+            rescuing. Consult the
+            <a
+              href="https://www.aspca.org/pet-care/cat-care/found-kitten"
+              target="_blank"
+              rel="noopener"
+              >ASPCA Found Kitten Guidelines</a
+            >
+            to learn how to safely care for or bottle-feed a young orphan.
+          </p>
+        </div>
+
+        <div class="ai-card__footer">
+          <button class="pill" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+              <path d="M7 10v10M3 14h4v6H3zM14 4l-1 5h6l-3 11h-6l1-12Z" stroke="#1f1f1f" stroke-width="1.5" fill="none"/>
+            </svg>
+            Helpful
+          </button>
+          <button class="pill" type="button">Share</button>
+          <button class="pill" type="button">Export</button>
+        </div>
+
+        <div class="disclaimer">
+          AI responses may include mistakes. Mother cats may also be on a
+          coffee run.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        a meme by
+        <a href="https://github.com/kaiwenzhou" target="_blank" rel="noopener"
+          >@kaiwenzhou</a
+        >
+        · not affiliated with google or any mother cat ·
+        <a href="https://github.com/kaiwenzhou/imababykittenwhereismama" target="_blank" rel="noopener">source</a>
+      </p>
+    </footer>
+  </body>
+</html>
